@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <!-- Favicon-->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/favicon-180.png">
+  <link rel="shortcut icon" href="img/favicon-32.png">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="author" content="Harrison Jansma">
+  <meta name="description" content="A model-based anomaly-detection system for billing failures at Sprint, driving a 5x increase in detectable failure types over Hive/PySpark pipelines across millions of records.">
+  <meta charset="UTF-8">
+  <title>Billing-Failure Anomaly Detection — Harrison Jansma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/linearicons.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <link rel="stylesheet" href="css/nice-select.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/refresh.css">
+    <link rel="stylesheet" href="css/chrome.css">
+
+    <style>
+      .post-body { padding-top: 46px; padding-bottom: 60px; }
+      .post-body h2 { font-family: 'Space Grotesk', sans-serif; margin-top: 40px; margin-bottom: 14px; }
+      .post-body h2:first-of-type { margin-top: 0; }
+      .post-body p { font-size: 16px; line-height: 1.8; margin-bottom: 18px; color: var(--muted, #4b5563); }
+      .post-body ul { margin-bottom: 20px; padding-left: 20px; }
+      .post-body li { font-size: 16px; line-height: 1.7; margin-bottom: 8px; color: var(--muted, #4b5563); }
+      .post-body a { text-decoration: underline; text-underline-offset: 2px; }
+      .kicker { text-transform: uppercase; letter-spacing: .16em; font-size: 12px; font-weight: 700; color: #6366f1; margin-bottom: 8px; }
+      .lede { font-size: 19px !important; line-height: 1.7 !important; color: #1f2937 !important; }
+      .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin: 28px 0 6px; }
+      .post-body code { background: rgba(99,102,241,.08); border-radius: 5px; padding: 1px 6px; font-size: 14px; }
+      .disclaimer { font-size: 14px; line-height: 1.6; color: #5b6373; background: rgba(99,102,241,.06);
+        border: 1px solid rgba(99,102,241,.16); border-left: 3px solid #6366f1; border-radius: 10px;
+        padding: 14px 18px; margin: 22px 0 4px; }
+      .metric-strip { display: flex; flex-wrap: wrap; gap: 30px; margin: 24px 0 6px; padding: 20px 0; border-top: 1px solid var(--line, #e8eaf2); border-bottom: 1px solid var(--line, #e8eaf2); }
+      .metric-strip div b { font-family: 'Space Grotesk', sans-serif; display: block; font-size: 1.5rem; color: var(--ink, #171a26); line-height: 1.1; }
+      .metric-strip div span { font-size: .8rem; color: var(--muted, #6b7385); }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">
+          <img src="img/favicon.svg" alt="">
+          <span class="brand-lockup">
+            <span class="brand-name">Harrison Jansma</span>
+            <span class="brand-kicker">ML Engineering &middot; GenAI</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false"><span class="lnr lnr-menu"></span></button>
+        <nav class="nav" data-nav-list>
+          <a class="nav-link" href="/">Home</a>
+          <a class="nav-link" href="about">About</a>
+          <a class="nav-link is-current" href="projects">Projects</a>
+          <a class="nav-link" href="huckleberry">Huck</a>
+          <span class="nav-div"></span>
+          <a class="nav-link nav-ext" href="https://www.amyjansma.com" target="_blank">The Wife<span class="ext-arrow">&#8599;</span></a>
+        </nav>
+      </div>
+      <div class="header-strip"></div>
+    </header>
+    <section class="about-banner">
+      <div class="container">
+        <div class="row d-flex align-items-center justify-content-center">
+          <div class="about-content col-lg-12">
+            <h1 class="text-white">Billing-Failure Anomaly Detection</h1>
+            <p class="text-white link-nav"><a href="/">Home </a>  <span class="lnr lnr-arrow-right"></span>  <a href="projects"> Projects</a>  <span class="lnr lnr-arrow-right"></span>  Billing-Failure Anomaly Detection</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="post-body">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <p class="kicker">Anomaly detection &middot; Big data &middot; Sprint (internship)</p>
+            <p class="lede">As a data-science intern at Sprint, I led research on a model-based anomaly-detection system for billing failures &mdash; and earned the only extension across an 80+ intern class.</p>
+            <div class="metric-strip"><div><b>5x</b><span>Detectable failure types</span></div><div><b>Millions</b><span>Records aggregated</span></div><div><b>Only 1</b><span>Extension / 80+ interns</span></div></div>
+            <h2>What I did</h2>
+            <p>I designed a novel model-training framework for anomaly detection on customer billing data, clustering common billing issues from account data. To feed it, I built Hive and PySpark pipelines aggregating millions of customer billing records across remote servers &mdash; unlocking training variables the data-science team hadn't been able to reach before.</p>
+            <h2>The result</h2>
+            <p>The framework drove a <b>5x increase</b> in the types of billing failure the system could detect. The internship turned into a three-month extension (remote from Dallas) &mdash; the only one offered across a class of 80+ interns.</p>
+            <h2>What it demonstrates</h2>
+            <p>Early proof of the pattern that runs through my career: build the data foundation yourself, then model on top of it &mdash; and turn a messy, large-scale data problem into something a team can actually use.</p>
+
+            <div class="cta-row">
+              <a href="projects" class="primary-btn text-uppercase">&larr; All projects</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <img src="img/favicon.svg" alt="">
+            <span>Harrison Jansma</span>
+          </div>
+          <p>Machine Learning Engineer &amp; Data Science Manager. Open to conversations about generative AI and applied ML.</p>
+          <a class="footer-email" href="mailto:contact@harrisonjansma.com">contact@harrisonjansma.com</a>
+        </div>
+        <div class="footer-col">
+          <div class="micro">Pages</div>
+          <div class="footer-links">
+            <a href="/">Home</a>
+            <a href="about">About</a>
+            <a class="is-current" href="projects">Projects</a>
+            <a href="huckleberry">Huck</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="micro">Elsewhere</div>
+          <div class="footer-links">
+            <a href="https://www.linkedin.com/in/harrisonjansma" target="_blank">LinkedIn <span class="ext-arrow">&#8599;</span></a>
+            <a href="https://github.com/harrisonjansma" target="_blank">GitHub <span class="ext-arrow">&#8599;</span></a>
+            <a href="https://medium.com/@harrisonjansma" target="_blank">Medium <span class="ext-arrow">&#8599;</span></a>
+            <a href="https://www.amyjansma.com" target="_blank">The Wife <span class="ext-arrow">&#8599;</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="footer-bottom">
+          <span>&copy; <script>document.write(new Date().getFullYear());</script> Harrison Jansma</span>
+          <span>Hand-built with HTML, CSS &amp; JavaScript &middot; GitHub Pages</span>
+        </div>
+      </div>
+    </footer>
+    <script src="js/vendor/jquery-2.2.4.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/vendor/bootstrap.min.js"></script>
+    <script src="js/easing.min.js"></script>
+    <script src="js/hoverIntent.js"></script>
+    <script src="js/superfish.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.tabs.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/simple-skillbar.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>

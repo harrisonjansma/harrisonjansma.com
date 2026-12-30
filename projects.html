@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<!-- Favicon-->
+	<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+	<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+	<link rel="apple-touch-icon" href="img/favicon-180.png">
+	<link rel="shortcut icon" href="img/favicon-32.png">
+	<meta name="theme-color" content="#4f46e5">
+	<meta name="author" content="Harrison Jansma">
+	<meta name="description" content="Projects by Harrison Jansma — generative-AI, real-time NLP, and applied ML systems built and shipped to production.">
+	<meta name="keywords" content="Harrison Jansma, projects, portfolio, Generative AI, LLM, RAG, NLP, credit ML">
+	<title>Projects — Harrison Jansma</title>
+
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/linearicons.css">
+	<link rel="stylesheet" href="css/font-awesome.min.css">
+	<link rel="stylesheet" href="css/chrome.css">
+	<link rel="stylesheet" href="css/site.css">
+	<!-- Arms the reveal transitions before first paint; without JS the
+	     content simply renders visible. -->
+	<script>if(!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.className+=' js-reveal';</script>
+</head>
+
+<body class="page-projects">
+
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="/">
+				<img src="img/favicon.svg" alt="">
+				<span class="brand-lockup">
+					<span class="brand-name">Harrison Jansma</span>
+					<span class="brand-kicker">ML Engineering &middot; GenAI</span>
+				</span>
+			</a>
+			<button class="nav-toggle" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false"><span class="lnr lnr-menu"></span></button>
+			<nav class="nav" data-nav-list>
+				<a class="nav-link" href="/">Home</a>
+				<a class="nav-link" href="about">About</a>
+				<a class="nav-link is-current" href="projects">Projects</a>
+				<a class="nav-link" href="huckleberry">Huck</a>
+				<span class="nav-div"></span>
+				<a class="nav-link nav-ext" href="https://www.amyjansma.com" target="_blank">The Wife<span class="ext-arrow">&#8599;</span></a>
+			</nav>
+		</div>
+		<div class="header-strip"></div>
+	</header>
+
+	<!-- Page head -->
+	<section class="grid-bg">
+		<div class="wrap page-head">
+			<div class="kicker">Projects</div>
+			<h1 class="hero-h1">Ten systems, prototype to production</h1>
+			<p>Generative AI and real-time NLP augmenting thousands of contact-center agents, credit models decisioning loans at large scale, and the earlier research and big-data work that got me there.</p>
+			<div class="filters">
+				<button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All work<span>10</span></button>
+				<button class="filter" type="button" data-filter="genai" aria-pressed="false">Generative AI<span>3</span></button>
+				<button class="filter" type="button" data-filter="nlp" aria-pressed="false">Real-Time NLP<span>2</span></button>
+				<button class="filter" type="button" data-filter="credit" aria-pressed="false">Credit ML<span>2</span></button>
+				<button class="filter" type="button" data-filter="earlier" aria-pressed="false">Earlier work<span>4</span></button>
+			</div>
+		</div>
+	</section>
+
+	<section class="projects-body">
+		<div class="wrap pad-projects">
+
+			<div class="featured" data-group="genai" data-reveal style="grid-template-columns:1fr">
+				<div>
+					<span class="featured-badge">Personal project</span>
+					<h3>Live Call Copilot</h3>
+					<p>A personal project exploring real-time agent assistance. It turns a support call into a two-voice transcript, self-drafting notes, RAG-retrieved procedure docs, and a sub-second frustration alert. Deepgram + OpenAI composed into a real-time product.</p>
+					<div class="pill-row">
+						<span class="pill pill--lg">Next.js</span>
+						<span class="pill pill--lg">Deepgram</span>
+						<span class="pill pill--lg">OpenAI</span>
+						<span class="pill pill--lg">pgvector</span>
+						<span class="pill pill--lg">Railway</span>
+					</div>
+					<div class="btn-row">
+						<a class="btn btn--grad" href="call-copilot">Read the write-up</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Generative AI & Real-Time NLP -->
+			<div class="project-group" data-group="genai nlp">
+				<div class="sechead sechead--group" data-reveal>
+					<h2>Generative AI &amp; Real-Time NLP</h2>
+					<p>Live, LLM-powered systems augmenting thousands of contact-center agents at Capital One.</p>
+				</div>
+
+				<a class="row-link" href="summarization" data-reveal data-cat="genai">
+					<span class="row-index">01</span>
+					<span>
+						<span class="row-cat">Generative AI</span>
+						<span class="row-title">Real-Time Call Summarization</span>
+						<span class="pill-row">
+							<span class="pill">GPT-4</span>
+							<span class="pill">Kafka</span>
+							<span class="pill">Python</span>
+							<span class="pill">AWS Lambda</span>
+						</span>
+					</span>
+					<span class="row-desc">An agentic GPT reasoning pipeline on Kafka that auto-drafts servicing-agent notes mid-call, with an LLM "agent-as-a-judge" review stage before anything reaches the agent.</span>
+					<span class="row-metrics">
+						<span><b>Real-time</b><span>Mid-call notes</span></span>
+						<span><b>Agentic</b><span>Draft + review</span></span>
+						<span><b>In pilot</b><span>Governed rollout</span></span>
+					</span>
+				</a>
+
+				<a class="row-link" href="rag" data-reveal data-cat="genai">
+					<span class="row-index">02</span>
+					<span>
+						<span class="row-cat">Retrieval &middot; RAG</span>
+						<span class="row-title">Live Procedure RAG</span>
+						<span class="pill-row">
+							<span class="pill">RAG</span>
+							<span class="pill">pgvector</span>
+							<span class="pill">Embeddings</span>
+							<span class="pill">Python</span>
+						</span>
+					</span>
+					<span class="row-desc">A retrieval-augmented generation system that runs vector-embedding retrieval over live call transcripts to surface the right procedure and training documents to agents in real time.</span>
+					<span class="row-metrics">
+						<span><b>Real-time</b><span>Mid-conversation</span></span>
+						<span><b>Vector search</b><span>Procedure docs</span></span>
+					</span>
+				</a>
+
+				<a class="row-link" href="complaint" data-reveal data-cat="nlp">
+					<span class="row-index">03</span>
+					<span>
+						<span class="row-cat">Real-Time NLP</span>
+						<span class="row-title">LLM Complaint Detection</span>
+						<span class="pill-row">
+							<span class="pill">LLMs</span>
+							<span class="pill">Prompt Eval</span>
+							<span class="pill">Python</span>
+						</span>
+					</span>
+					<span class="row-desc">An LLM system that detects and categorizes customer complaints on live transcripts and flags escalations — lifting complaint capture sharply over a legacy frustration-phrase flag, at high precision. Earned an internal excellence award; pilot planned for 2026.</span>
+					<span class="row-metrics">
+						<span><b>GenAI</b><span>Complaint capture</span></span>
+						<span><b>High precision</b><span>vs legacy flag</span></span>
+					</span>
+				</a>
+
+				<a class="row-link" href="sentiment" data-reveal data-cat="nlp">
+					<span class="row-index">04</span>
+					<span>
+						<span class="row-cat">Real-Time NLP</span>
+						<span class="row-title">Frustrated-Customer Alerting</span>
+						<span class="pill-row">
+							<span class="pill">LLMs</span>
+							<span class="pill">PyTorch</span>
+							<span class="pill">Kafka</span>
+							<span class="pill">DynamoDB</span>
+						</span>
+					</span>
+					<span class="row-desc">Capital One's first real-time AI alert system — streaming LLM sentiment over live calls at scale, alerting managers to de-escalate in real time.</span>
+					<span class="row-metrics">
+						<span><b>Real-time</b><span>Live alerting</span></span>
+						<span><b>At scale</b><span>Across the business</span></span>
+						<span><b>Streaming</b><span>Real-time pipeline</span></span>
+					</span>
+				</a>
+			</div>
+
+			<!-- Applied ML & Credit Risk -->
+			<div class="project-group" data-group="credit">
+				<div class="sechead sechead--group" data-reveal>
+					<h2>Applied ML &amp; Credit Risk</h2>
+					<p>Models that decision loans at large scale in auto lending.</p>
+				</div>
+
+				<a class="row-link" href="underwriting" data-reveal data-cat="credit">
+					<span class="row-index">05</span>
+					<span>
+						<span class="row-cat">Credit ML</span>
+						<span class="row-title">Auto-Loan Underwriting ML Suite</span>
+						<span class="pill-row">
+							<span class="pill">Python</span>
+							<span class="pill">XGBoost</span>
+							<span class="pill">scikit-learn</span>
+							<span class="pill">Snowflake</span>
+						</span>
+					</span>
+					<span class="row-desc">Engineered and maintained the machine-learning suite behind Capital One's auto-loan underwriting, finding signal in credit characteristics tied to loan performance to decision loans at large scale.</span>
+					<span class="row-metrics">
+						<span><b>Production ML</b><span>Credit risk</span></span>
+						<span><b>Regulated</b><span>High-volume</span></span>
+					</span>
+				</a>
+
+				<a class="row-link" href="credit-policy" data-reveal data-cat="credit">
+					<span class="row-index">06</span>
+					<span>
+						<span class="row-cat">Reinforcement Learning</span>
+						<span class="row-title">Credit-Policy Simulation Engine</span>
+						<span class="pill-row">
+							<span class="pill">Reinforcement Learning</span>
+							<span class="pill">Python</span>
+							<span class="pill">Simulation</span>
+						</span>
+					</span>
+					<span class="row-desc">Built a simulation engine that generates synthetic loan applications to power a reinforcement-learning task that optimizes credit policy — testing decisions before they ever touch a real applicant.</span>
+					<span class="row-metrics">
+						<span><b>RL</b><span>Policy optimization</span></span>
+						<span><b>Synthetic</b><span>Application simulation</span></span>
+					</span>
+				</a>
+			</div>
+
+			<!-- Earlier Work -->
+			<div class="project-group" data-group="earlier">
+				<div class="sechead sechead--group" data-reveal>
+					<h2>Earlier Work</h2>
+					<p>Where I sharpened the fundamentals — research, big data, and NLP.</p>
+				</div>
+
+				<a class="row-link" href="anomaly" data-reveal data-cat="earlier">
+					<span class="row-index">07</span>
+					<span>
+						<span class="row-cat">Anomaly Detection &middot; Sprint</span>
+						<span class="row-title">Billing-Failure Anomaly Detection</span>
+						<span class="pill-row">
+							<span class="pill">PySpark</span>
+							<span class="pill">Hive</span>
+							<span class="pill">Python</span>
+							<span class="pill">Anomaly Detection</span>
+						</span>
+					</span>
+					<span class="row-desc">Designed a novel model-training framework for anomaly detection on customer billing data, and built Hive and PySpark pipelines aggregating millions of records. The framework drove a 5x increase in the types of billing failure the system could detect — earning the only extension across an 80+ intern class.</span>
+					<span class="row-metrics">
+						<span><b>5x</b><span>Detectable failure types</span></span>
+						<span><b>Millions</b><span>Records aggregated</span></span>
+					</span>
+				</a>
+
+				<a class="row-link" href="emotion" data-reveal data-cat="earlier">
+					<span class="row-index">08</span>
+					<span>
+						<span class="row-cat">NLP Research &middot; UPenn</span>
+						<span class="row-title">Population-Scale Emotion Classification</span>
+						<span class="pill-row">
+							<span class="pill">Python</span>
+							<span class="pill">scikit-learn</span>
+							<span class="pill">NLTK</span>
+							<span class="pill">Web Scraping</span>
+						</span>
+					</span>
+					<span class="row-desc">Partnered with University of Pennsylvania sociologists on a long-term, population-level NLP study — building an emotion-classification model and designing Python scrapers over millions of public social-media profiles to measure population-wide shifts in emotional state following major political events.</span>
+					<span class="row-metrics">
+						<span><b>Millions</b><span>Profiles processed</span></span>
+						<span><b>Research</b><span>Sociology study</span></span>
+					</span>
+				</a>
+
+				<a class="row-link" href="teaching" data-reveal data-cat="earlier">
+					<span class="row-index">09</span>
+					<span>
+						<span class="row-cat">Teaching &middot; General Assembly</span>
+						<span class="row-title">Data Science Instruction</span>
+						<span class="pill-row">
+							<span class="pill">Python</span>
+							<span class="pill">pandas</span>
+							<span class="pill">scikit-learn</span>
+							<span class="pill">Jupyter</span>
+						</span>
+					</span>
+					<span class="row-desc">Taught core data-science concepts on-site at Intuit through General Assembly — leading courses for software and data engineers during graduate study, translating dense statistical ideas into practical intuition they could apply on the job.</span>
+					<span class="row-metrics">
+						<span><b>Intuit</b><span>On-site cohort</span></span>
+						<span><b>Core DS</b><span>For engineers</span></span>
+					</span>
+				</a>
+
+				<a class="row-link" href="writing" data-reveal data-cat="earlier">
+					<span class="row-index">10</span>
+					<span>
+						<span class="row-cat">NLP &middot; Writing</span>
+						<span class="row-title">Self-Taught Projects &amp; Technical Writing</span>
+						<span class="pill-row">
+							<span class="pill">LDA</span>
+							<span class="pill">scikit-learn</span>
+							<span class="pill">KMeans</span>
+							<span class="pill">Medium</span>
+						</span>
+					</span>
+					<span class="row-desc">Taught myself the field in the open — unsupervised LDA topic modelling that isolated toxic Wikipedia comments into their own cluster, KMeans/agglomerative clustering on survey data, and widely-read data-science writing on freeCodeCamp and Towards Data Science.</span>
+					<span class="row-metrics">
+						<span><b>2 articles</b><span>freeCodeCamp &middot; TDS</span></span>
+						<span><b>LDA &middot; NLP</b><span>Topic modelling</span></span>
+					</span>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="wrap footer-grid">
+			<div class="footer-col">
+				<div class="footer-brand">
+					<img src="img/favicon.svg" alt="">
+					<span>Harrison Jansma</span>
+				</div>
+				<p>Machine Learning Engineer &amp; Data Science Manager. Open to conversations about generative AI and applied ML.</p>
+				<a class="footer-email" href="mailto:contact@harrisonjansma.com">contact@harrisonjansma.com</a>
+			</div>
+			<div class="footer-col">
+				<div class="micro">Pages</div>
+				<div class="footer-links">
+					<a href="/">Home</a>
+					<a href="about">About</a>
+					<a class="is-current" href="projects">Projects</a>
+					<a href="huckleberry">Huck</a>
+				</div>
+			</div>
+			<div class="footer-col">
+				<div class="micro">Elsewhere</div>
+				<div class="footer-links">
+					<a href="https://www.linkedin.com/in/harrisonjansma" target="_blank">LinkedIn <span class="ext-arrow">&#8599;</span></a>
+					<a href="https://github.com/harrisonjansma" target="_blank">GitHub <span class="ext-arrow">&#8599;</span></a>
+					<a href="https://medium.com/@harrisonjansma" target="_blank">Medium <span class="ext-arrow">&#8599;</span></a>
+					<a href="https://www.amyjansma.com" target="_blank">The Wife <span class="ext-arrow">&#8599;</span></a>
+				</div>
+			</div>
+		</div>
+		<div class="wrap">
+			<div class="footer-bottom">
+				<span>&copy; <script>document.write(new Date().getFullYear());</script> Harrison Jansma</span>
+				<span>Hand-built with HTML, CSS &amp; JavaScript &middot; GitHub Pages</span>
+			</div>
+		</div>
+	</footer>
+
+
+	<script src="js/site.js"></script>
+</body>
+</html>
